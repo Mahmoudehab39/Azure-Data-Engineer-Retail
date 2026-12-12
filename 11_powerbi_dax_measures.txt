@@ -1,0 +1,7 @@
+Total Sales = SUM('dw fact_sales'[total_amount])
+
+Total Orders = COUNTROWS('dw fact_sales')
+
+Total Quantity = SUM('dw fact_sales'[quantity])
+
+Average Order Value = DIVIDE([Total Sales], [Total Orders])
